@@ -1,5 +1,5 @@
 ## Hi there 👋
-# Emir
+# I'm Emir.
 
 Developer focused on building clean, maintainable software and games.
 
