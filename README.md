@@ -14,7 +14,6 @@
 | **Digalpa** · [site](https://www.digalpa.com) | Doğal taş firması için çok dilli kurumsal web sitesi | Laravel |
 | **Yaşam Konforu** · [site](https://yasamkonforu.com) | Bakım danışmanlığı platformu ve yönetim paneli (geliştirme devam ediyor) | Laravel |
 | **Kelam** | Yapay zekâ destekli sohbet, Kuran okuma ve namaz takibi sunan mobil uygulama; App Store ve Google Play'de yayında | Flutter, Firebase, Gemini API (React Native'e taşınıyor) |
-| **Kent Kaos** · [Steam](https://store.steampowered.com/app/4134150/Kent_Kaos/) | Balbal Games'in 2–4 oyunculu online strateji kart oyunu (4 kişilik ekip) | Unity, C# |
  
 ### Diğer web projeleri
  
